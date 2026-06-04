@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Gửi tin nhắn từ kênh Facebook Messenger</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>1b038e4a-988b-402c-859b-f674a834e948</testCaseGuid>
+</TestCaseEntity>
